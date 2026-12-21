@@ -24,6 +24,8 @@
   },
   "devDependencies": {
     "turbo": "^2.0.14",
-    "prettier": "^3.2.5"
+    "prettier": "^3.2.5",
+    "ajv": "^8.17.1",
+    "vite": "^8.3.8"
   }
 }
