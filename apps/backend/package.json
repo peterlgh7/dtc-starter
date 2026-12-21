@@ -14,6 +14,7 @@
   ],
   "scripts": {
     "build": "medusa build",
+    "cloud:prebuild": "node bench/patch.js",
     "start": "medusa start",
     "dev": "medusa develop",
     "test:integration:http": "TEST_TYPE=integration:http NODE_OPTIONS=--experimental-vm-modules jest --silent=false --runInBand --forceExit",
